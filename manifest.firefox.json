@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Grid Saver for Instagram",
   "short_name": "Grid Saver",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Save the photos, reels and carousels from an Instagram profile or post in full quality, in one ZIP. Not affiliated with Instagram.",
   "permissions": [
     "scripting",
