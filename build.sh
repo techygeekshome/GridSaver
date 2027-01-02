@@ -6,7 +6,7 @@
 #   GridSaver-firefox.zip  Firefox package (Firefox manifest, files at the root)
 set -euo pipefail
 cd "$(dirname "$0")"
-FILES="background.js bridge.js config.js extract.js hook.js results.css results.html results.js scan.js site.js zip.js icons"
+FILES="links.js background.js bridge.js config.js extract.js hook.js results.css results.html results.js scan.js site.js zip.js icons"
 OUT=dist; TMP=$(mktemp -d)
 mkdir -p "$OUT"
 rm -f "$OUT"/GridSaver*.zip

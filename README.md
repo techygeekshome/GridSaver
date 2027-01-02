@@ -95,6 +95,8 @@ If you installed Grid Saver while the page was already open, refresh the page on
 
 Grid Saver only reads what Instagram already sends to your browser while you look at a page, and only downloads from Instagram's own servers. It has no account, no analytics and sends nothing anywhere else. The only thing it stores is your filter settings, on your own computer.
 
+Guides and See what's new are links to our website. They are built in, and a page opens only when you click one. The link says which extension it came from, so we can count visits. It says nothing about you, and the extension itself sends nothing to us.
+
 ## ☕ Support
 
 Grid Saver for Instagram is free and always will be. If it saved you some time, you can [buy us a coffee on Ko-fi](https://ko-fi.com/techygeekshome). Welcome, but never expected.
